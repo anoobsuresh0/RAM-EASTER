@@ -18,7 +18,7 @@ Processes owned by the system cannot be measured without admin rights, so they a
 
 Needs macOS 13 or later. Runs on Apple silicon and Intel Macs.
 
-1. Download `RAM-Eater-1.0.dmg` from the [latest release](https://github.com/anoobsuresh0/RAM-EASTER/releases/latest) and open it.
+1. Download `RAM-Eater-1.0.1.dmg` from the [latest release](https://github.com/anoobsuresh0/RAM-EASTER/releases/latest) and open it.
 2. Drag **RAM Eater** onto the **Applications** folder.
 
 ### First launch

@@ -55,7 +55,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         if let tint { attributes[.foregroundColor] = tint }
         let percent = Int((memory.usedFraction * 100).rounded())
         button.attributedTitle = NSAttributedString(string: " \(percent)%", attributes: attributes)
-        button.contentTintColor = tint
+        // The symbol carries its own colour: contentTintColor draws the whole item black on macOS 26.
+        let symbol = NSImage(systemSymbolName: "memorychip", accessibilityDescription: "Memory")
+        if let tint {
+            button.image = symbol?.withSymbolConfiguration(NSImage.SymbolConfiguration(paletteColors: [tint]))
+        } else {
+            button.image = symbol
+        }
     }
 
     @objc private func openActivityMonitor() {
